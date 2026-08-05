@@ -1,0 +1,19 @@
+{
+  "overview": "A decorative clover clock face whose scattered clovers, Greek letter pairs, and corner clovers track seconds, quarter-minutes, and hours in real time.",
+  "features": [
+    "60 scattered clovers form a seconds loop with one hidden per second",
+    "Four off-leaf Greek pairs mark quarter-minutes in red",
+    "Eight on-leaf Greek pairs mark the current hour in red",
+    "Blue numbered corners appear during hours 12, 3, 6, and 9",
+    "Digital HH:MM:SS readout with red seconds and an ACTIVE HOUR caption",
+    "Drift-free timing read fresh from the local device clock every tick"
+  ],
+  "category": "tool",
+  "tags": [
+    "clock",
+    "animation",
+    "svg",
+    "behavior-rework"
+  ],
+  "last_updated": "2026-08-05T21:02:20.199Z"
+}
